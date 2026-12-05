@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">BE-Lwezer</string>
+    <string name="greeting_title">Olá, Capitão</string>
+    <string name="greeting_subtitle">Organize suas peladas e campeonatos</string>
+    <string name="btn_create_games">Criar Jogos</string>
+    <string name="tab_home">Início</string>
+    <string name="tab_matches">Partidas</string>
+    <string name="tab_stats">Estatíst.</string>
+    <string name="tab_clubs">Clubes</string>
+    <string name="tab_notices">Avisos</string>
+    <string name="tab_ads">Anúncios</string>
+    <string name="tab_stats_full">Estatísticas</string>
+    <string name="section_weekly_calendar">Calendário Semanal</string>
+    <string name="filter_all_days">Todos</string>
+    <string name="subtab_all_matches">Todos os Jogos</string>
+    <string name="subtab_open_registration">Inscrições Abertas</string>
+    <string name="section_highlights">Destaques &amp; Ranking</string>
+    <string name="btn_see_all">Ver tudo</string>
+    <string name="btn_enroll">Inscrever-se</string>
+    <string name="btn_enrolled">Inscrito</string>
+    <string name="label_finished">Finalizada</string>
+    <string name="label_open">Aberta</string>
+    <string name="label_scheduled">Agendada</string>
+    <string name="empty_matches_title">Nenhuma partida encontrada</string>
+    <string name="empty_matches_subtitle">Toque em \"Criar Jogos\" para agendar a próxima pelada.</string>
+</resources>
